@@ -1,0 +1,23 @@
+name: Publish program 6
+on:
+  push:
+    branches: [main]
+    paths: ['program-6/**']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build and publish
+        working-directory: program-6
+        env:
+          DH: ${{ secrets.DOCKERHUB_USERNAME }}
+          TOKEN: ${{ secrets.DOCKERHUB_TOKEN }}
+        run: |
+          if [ -z "$DH" ] || [ -z "$TOKEN" ]; then echo "Configure Docker Hub secrets to enable publishing"; exit 0; fi
+          docker build -t "$DH/program-6:latest" .
+          printf '%s' "$TOKEN" | docker login -u "$DH" --password-stdin
+          docker push "$DH/program-6:latest"
