@@ -1,5 +1,17 @@
 # 4. Build an app tracked by Git
 
+## Ubuntu quick start
+
+After extracting the GitHub ZIP in Downloads, paste this into Bash.
+
+```bash
+bash ~/Downloads/Devops-Lab-main/program-4/run.sh
+```
+
+Inside this folder use `bash run.sh`. Use the printed container ID for cleanup. If the port is busy, prefix the command with `PORT=5051 `. Enter an empty GitHub owner/repo to publish a standalone copy, or press Enter to skip.
+
+The manual steps below are an alternative. Skip them if the script already ran.
+
 Use Bash in `program-4` with Docker running.
 
 ## Run
