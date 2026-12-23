@@ -1,5 +1,17 @@
 # 7. Deploy Nginx on Minikube
 
+## Ubuntu quick start
+
+After extracting the GitHub ZIP in Downloads, paste this into Bash.
+
+```bash
+bash ~/Downloads/Devops-Lab-main/program-7/run.sh
+```
+
+Inside this folder use `bash run.sh`. Keep the terminal open for browser access. Press Ctrl+C to finish. Labs 7 and 10 share the nginx-deployment name, so run one at a time.
+
+The manual steps below are an alternative. Skip them if the script already ran.
+
 Use Bash in `program-7` with Docker running. Install Minikube and kubectl. Check that the current context is your own lab cluster.
 
 ## Run
