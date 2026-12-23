@@ -1,5 +1,17 @@
 # 6. Publish to Docker Hub and GitHub Container Registry
 
+## Ubuntu quick start
+
+After extracting the GitHub ZIP in Downloads, paste this into Bash.
+
+```bash
+bash ~/Downloads/Devops-Lab-main/program-6/run.sh
+```
+
+Inside this folder use `bash run.sh`. Enter usernames to publish latest, or press Enter to skip each destination. Use an empty owner/repo for the optional standalone Git push. The Actions workflow remains in the original shared repo.
+
+The manual steps below are an alternative. Skip them if the script already ran.
+
 Use Bash in `program-6` with Docker running.
 
 ## Run
